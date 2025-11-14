@@ -4,8 +4,8 @@
 # 使用huggingface上已经训练好的模型
 python webui.py \
     --load_8bit False \
-    --base_model 'minlik/chinese-alpaca-plus-7b-merged' \
-    --lora_weights 'entity303/lawgpt-lora-7b-v2' \
+    --base_model '/mnt/workspace/huggingface/hub/models--minlik--chinese-alpaca-plus-7b-merged' \
+    --lora_weights '/mnt/workspace/huggingface/hub/models--entity303--lawgpt-lora-7b-v2' \
     --prompt_template "law_template" \
     --server_name "0.0.0.0" \
     --share_gradio True \

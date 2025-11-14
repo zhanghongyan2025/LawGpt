@@ -197,7 +197,7 @@ def main(
             gr.components.Checkbox(label="Stream output",  value=True),
         ],
         outputs=[
-            gr.inputs.Textbox(
+            gr.Textbox(
                 lines=8,
                 label="Output",
             )
